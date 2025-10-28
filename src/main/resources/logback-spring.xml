@@ -68,7 +68,8 @@
         </encoder>
     </appender>
 
-    <root level="INFO">
+<!--    Don't hardcode logging level, instead use application.properties value-->
+    <root level="${logging.level.root}">
         <appender-ref ref="CONSOLE"/>
     </root>
 
